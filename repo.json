@@ -13,8 +13,21 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "de52cf87b5c6c5863c91e1202aa498ebf0c91bf8709afeab8ebf0a29d02daaff",
+      "sha256": "27416726fa1c90f6c1706914660f90fb930c72c8e356560e55e5e5d1a1c9956f",
       "icon": "icons/anikoto.png"
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "version": "1.0.0",
+      "language": "hi",
+      "description": "Bollywood, Hollywood and South Hindi-dubbed movies and web series from HDHub4u with MP4 and HLS streams.",
+      "adult": false,
+      "engine": "kotlin",
+      "file": "extensions/hdhub4u-1.0.0.zs",
+      "size": 118869,
+      "sha256": "496b65d5faa9f3c947f8bb316cd295486f16baa3c821e7bd2ccccd95031f5eb3",
+      "icon": "icons/hdhub4u.png"
     },
     {
       "id": "kamababa",
@@ -26,7 +39,7 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "fa70f7cff11fd370f148508c7a66439da0b0fd55967ccf0d1c6a562308c6a668",
+      "sha256": "0752c564be0b7b24cf0456c050f6b31ac57da995b186f010865b09e9544d688b",
       "icon": "icons/kamababa.png"
     },
     {
@@ -39,7 +52,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.2.zs",
       "size": 143173,
-      "sha256": "b7428a687212f087d19849d057373ecd3ee22d43262a239bcf7526f754cb57e4",
+      "sha256": "830fd4953b28c5b162ac082d7b9f1f2d485f6877aa3f7166f4f7ab3a691b1195",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
