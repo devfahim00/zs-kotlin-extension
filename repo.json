@@ -13,7 +13,7 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "eaefdcda20a7bfb634f46c84f0215f436ad3f597e4440671aa655b0274c2159d",
+      "sha256": "a1f517cc5ed28111312f4c03e08e987ae72958a661fe31a96fae9d6202e17c33",
       "icon": "icons/anikoto.png"
     },
     {
@@ -26,8 +26,21 @@
       "engine": "kotlin",
       "file": "extensions/bdixbdiptv-1.0.0.zs",
       "size": 102703,
-      "sha256": "c5843cfc238367e1464b1dcd7bc7441920ba770437416725c952abf91838d04c",
+      "sha256": "90100e9d3603d1017d816e9977fad914518e1e039ade72b807c49f73b21b9412",
       "icon": "icons/bdixbdiptv.png"
+    },
+    {
+      "id": "circleftp",
+      "name": "CircleFTP",
+      "version": "1.0.0",
+      "language": "bn",
+      "description": "BDIX movies and TV series from CircleFTP - English, Hindi, South Indian dubbed, anime, documentaries and WWE as direct MP4 files from BDIX FTP servers.",
+      "adult": false,
+      "engine": "kotlin",
+      "file": "extensions/circleftp-1.0.0.zs",
+      "size": 29309,
+      "sha256": "b0bd5cd7bdc59745e75f0d05e997efb547c01d18896b05804026259c6d3b9969",
+      "icon": "icons/circleftp.png"
     },
     {
       "id": "hdhub4u",
@@ -39,7 +52,7 @@
       "engine": "kotlin",
       "file": "extensions/hdhub4u-1.0.2.zs",
       "size": 123056,
-      "sha256": "e0d8dd61ca99ada3eab238b7a27d46ddba52c3ac6959ec6886993b9232fe314a",
+      "sha256": "bdd77a20c9561609977cd1dc32036f20702883e9a7d471047a8d16783662d3da",
       "icon": "icons/hdhub4u.png"
     },
     {
@@ -52,7 +65,7 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "20b4ca08ec318eca26906ca412b1ec235f4b1400e9c173ffee2d802826dd5940",
+      "sha256": "28877eebc7ee157a6bfbdce9f7e29ee59c3eefe8051b248558bdb9d8b7e7183b",
       "icon": "icons/kamababa.png"
     },
     {
@@ -65,7 +78,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.2.zs",
       "size": 143173,
-      "sha256": "b5c265a234074e36c46eddbff37248814b3f5f69802c38a13d4c921b4c3d50d0",
+      "sha256": "49fe7cba1dfe09989b24f989a05114de4f5ef60b0805948ea572acbbbc1fc685",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
