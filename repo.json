@@ -4,6 +4,19 @@
   "description": "Official ZeroStream Kotlin extensions - compiled .zs plugin packages for the ZeroStream app",
   "extensions": [
     {
+      "id": "anikoto",
+      "name": "AniKoto",
+      "version": "1.0.0",
+      "language": "en",
+      "description": "Anime series and movies from AniKoto with sub and dub HLS streams.",
+      "adult": false,
+      "engine": "kotlin",
+      "file": "extensions/anikoto-1.0.0.zs",
+      "size": 113649,
+      "sha256": "de52cf87b5c6c5863c91e1202aa498ebf0c91bf8709afeab8ebf0a29d02daaff",
+      "icon": "icons/anikoto.png"
+    },
+    {
       "id": "kamababa",
       "name": "Kamababa",
       "version": "1.2.2",
@@ -13,7 +26,7 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "4e3a40745fd153860fc20bd32059eb36fe15cf2703e52f2756262523397f988a",
+      "sha256": "fa70f7cff11fd370f148508c7a66439da0b0fd55967ccf0d1c6a562308c6a668",
       "icon": "icons/kamababa.png"
     },
     {
@@ -26,7 +39,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.2.zs",
       "size": 143173,
-      "sha256": "f2ed417f600c70749453c42a848495a1aa501b9bc333adccc01ba1c96162a9f9",
+      "sha256": "b7428a687212f087d19849d057373ecd3ee22d43262a239bcf7526f754cb57e4",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
