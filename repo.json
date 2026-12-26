@@ -19,14 +19,14 @@
     {
       "id": "hdhub4u",
       "name": "HDHub4u",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "language": "hi",
       "description": "Bollywood, Hollywood and South Hindi-dubbed movies and web series from HDHub4u with MP4 and HLS streams.",
       "adult": false,
       "engine": "kotlin",
-      "file": "extensions/hdhub4u-1.0.0.zs",
-      "size": 118869,
-      "sha256": "496b65d5faa9f3c947f8bb316cd295486f16baa3c821e7bd2ccccd95031f5eb3",
+      "file": "extensions/hdhub4u-1.0.1.zs",
+      "size": 120334,
+      "sha256": "9ce07fc939747380c44487e3f68855ce2d6bada6781f544ac80bd8dccc345728",
       "icon": "icons/hdhub4u.png"
     },
     {
