@@ -6,14 +6,14 @@
     {
       "id": "kamababa",
       "name": "Kamababa",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "language": "bn",
       "description": "Desi and Indian adult movies, TV and web series from Kamababa with MP4 streams.",
       "adult": true,
       "engine": "kotlin",
-      "file": "extensions/kamababa-1.2.0.zs",
-      "size": 111532,
-      "sha256": "c790bb794eaf875a72c381ca7fc06f11ebf596cd2c9717cf58ad434e7a9488b3",
+      "file": "extensions/kamababa-1.2.1.zs",
+      "size": 112245,
+      "sha256": "03058e11218ba683f9506f2dfeec5e2b8717c7249a6995b05ae07c76293e29a0",
       "icon": "icons/kamababa.png"
     },
     {
@@ -26,7 +26,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.2.zs",
       "size": 143173,
-      "sha256": "a5e4eb60924f8a5e437d5262762bc1ed39d8d9f15d161fa99d72bba79f2766e3",
+      "sha256": "36bed9f2129f4219c147d0bfe9d3caa8f1719b5cff5456c194f081b52fdb6136",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
