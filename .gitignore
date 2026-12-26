@@ -1,0 +1,4 @@
+# demo build artifacts
+demo/build/
+demo/.cache/
+demo/demo-*.zs

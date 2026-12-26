@@ -1,0 +1,20 @@
+{
+  "id": "demo",
+  "name": "ZeroStream Demo",
+  "version": "1.0.0",
+  "abiVersion": 1,
+  "author": "devfahim00",
+  "language": "en",
+  "description": "Demo extension with sample content",
+  "adult": false,
+  "icon": "icon.png",
+  "engine": "kotlin",
+  "entryClass": "com.devfahim00.zskotlin.demo.DemoPlugin",
+  "capabilities": {
+    "home": true,
+    "search": true,
+    "details": true,
+    "sources": true,
+    "tv": true
+  }
+}
