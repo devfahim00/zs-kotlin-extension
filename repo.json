@@ -1,19 +1,32 @@
 {
   "name": "zs-kotlin-extension (official)",
   "website": "https://github.com/devfahim00/zs-kotlin-extension",
-  "description": "Official ZeroStream Kotlin extensions - CloudStream-style compiled .zs plugins for the ZeroStream app",
+  "description": "Official ZeroStream Kotlin extensions - compiled .zs plugin packages for the ZeroStream app",
   "extensions": [
     {
-      "id": "videoxxx-kt",
-      "name": "VideoXXX Kotlin",
-      "version": "1.0.1",
-      "language": "en",
-      "description": "Kotlin-engine edition of the VideoXXX provider (videoxxx.sex). Desi, Indian, amateur and international clips with MP4 streams up to 1080p. Reference implementation of the CloudStream-style compiled .zs extension.",
+      "id": "kamababa",
+      "name": "Kamababa",
+      "version": "1.0.0",
+      "language": "bn",
+      "description": "Desi and Indian adult movies, TV and web series from Kamababa with MP4 streams.",
       "adult": true,
       "engine": "kotlin",
-      "file": "extensions/videoxxx-kt-1.0.1.zs",
-      "size": 143214,
-      "sha256": "a856e67563375fe670920960f09e0fcd9a63bd713a1465dda0b8485f347d2e79",
+      "file": "extensions/kamababa-1.0.0.zs",
+      "size": 104731,
+      "sha256": "dbb33d25845c38aa37513ce6a1fe735530677f6545e28ab9c70c8f4749a858ff",
+      "icon": "icons/kamababa.png"
+    },
+    {
+      "id": "videoxxx-kt",
+      "name": "VideoXXX",
+      "version": "1.0.2",
+      "language": "en",
+      "description": "VideoXXX provider (videoxxx.sex). Desi, Indian, amateur and international clips with MP4 streams up to 1080p.",
+      "adult": true,
+      "engine": "kotlin",
+      "file": "extensions/videoxxx-kt-1.0.2.zs",
+      "size": 143173,
+      "sha256": "c425e027af0003da1d6bf2751c0bed2c00dbb771ce285c2c873afba51d6b1b4e",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
