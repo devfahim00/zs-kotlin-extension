@@ -13,7 +13,7 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "27416726fa1c90f6c1706914660f90fb930c72c8e356560e55e5e5d1a1c9956f",
+      "sha256": "507a6689b262d7f82b19ef404ee0c064b28751fd54e74e68ef10ef82b2cb34ed",
       "icon": "icons/anikoto.png"
     },
     {
@@ -26,7 +26,7 @@
       "engine": "kotlin",
       "file": "extensions/hdhub4u-1.0.1.zs",
       "size": 120334,
-      "sha256": "9ce07fc939747380c44487e3f68855ce2d6bada6781f544ac80bd8dccc345728",
+      "sha256": "2dc4c5de7827b8db858372fab9c2b1dfd02498c3b51a2766e5d52c1474ff0010",
       "icon": "icons/hdhub4u.png"
     },
     {
@@ -39,7 +39,7 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "0752c564be0b7b24cf0456c050f6b31ac57da995b186f010865b09e9544d688b",
+      "sha256": "0d51b92b767ee5ab031dca94f463874d9decdc58bb9ec179367af87cf746bdc6",
       "icon": "icons/kamababa.png"
     },
     {
@@ -52,7 +52,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.2.zs",
       "size": 143173,
-      "sha256": "830fd4953b28c5b162ac082d7b9f1f2d485f6877aa3f7166f4f7ab3a691b1195",
+      "sha256": "18bdb28dbd4bec68aa093ff90be60401d402c030e3a6be602b6c9b378f448398",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
