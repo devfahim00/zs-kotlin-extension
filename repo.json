@@ -13,8 +13,21 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "42f967189ea46ed0da3bd43a65da3ba6bb5e1d29b8be29de840229a2b311fe95",
+      "sha256": "eaefdcda20a7bfb634f46c84f0215f436ad3f597e4440671aa655b0274c2159d",
       "icon": "icons/anikoto.png"
+    },
+    {
+      "id": "bdixbdiptv",
+      "name": "(BDIX) BD IP TV",
+      "version": "1.0.0",
+      "language": "bn",
+      "description": "BDIX live TV from BD IP TV and IpTvIDN - live sports, news, Bangla, Hindi, movies, documentary, kids and music channels as HLS streams.",
+      "adult": false,
+      "engine": "kotlin",
+      "file": "extensions/bdixbdiptv-1.0.0.zs",
+      "size": 102703,
+      "sha256": "c5843cfc238367e1464b1dcd7bc7441920ba770437416725c952abf91838d04c",
+      "icon": "icons/bdixbdiptv.png"
     },
     {
       "id": "hdhub4u",
@@ -26,7 +39,7 @@
       "engine": "kotlin",
       "file": "extensions/hdhub4u-1.0.2.zs",
       "size": 123056,
-      "sha256": "b2df7b215e4ee022ae6feff377cc9ec535350c08f72abd6463da28d473cfb0de",
+      "sha256": "e0d8dd61ca99ada3eab238b7a27d46ddba52c3ac6959ec6886993b9232fe314a",
       "icon": "icons/hdhub4u.png"
     },
     {
@@ -39,7 +52,7 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "177a37ae46b2944b0da449f9465b20acfde78cca9362845f0cb76eaa0b079f97",
+      "sha256": "20b4ca08ec318eca26906ca412b1ec235f4b1400e9c173ffee2d802826dd5940",
       "icon": "icons/kamababa.png"
     },
     {
@@ -52,7 +65,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.2.zs",
       "size": 143173,
-      "sha256": "5d72303272a26a01b683f49e5a6980c6b25980cc92ec310dbbaa4ab5a189e76a",
+      "sha256": "b5c265a234074e36c46eddbff37248814b3f5f69802c38a13d4c921b4c3d50d0",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
