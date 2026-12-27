@@ -13,7 +13,7 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "a1f517cc5ed28111312f4c03e08e987ae72958a661fe31a96fae9d6202e17c33",
+      "sha256": "95a8b8b81824b9ce3cc7aaa0a6981dedf63a55c2a28efe9369740b63dd84a669",
       "icon": "icons/anikoto.png"
     },
     {
@@ -26,7 +26,7 @@
       "engine": "kotlin",
       "file": "extensions/bdixbdiptv-1.0.0.zs",
       "size": 102703,
-      "sha256": "90100e9d3603d1017d816e9977fad914518e1e039ade72b807c49f73b21b9412",
+      "sha256": "3f682008c2f68d1c9c0180dcd8c350e569b28058b7bc2363bbd757e36407e233",
       "icon": "icons/bdixbdiptv.png"
     },
     {
@@ -39,8 +39,21 @@
       "engine": "kotlin",
       "file": "extensions/circleftp-1.0.0.zs",
       "size": 29309,
-      "sha256": "b0bd5cd7bdc59745e75f0d05e997efb547c01d18896b05804026259c6d3b9969",
+      "sha256": "e314b31d95b40b9983f79fddbcbd9539d12b12609eb375c4b1924331c4956c7a",
       "icon": "icons/circleftp.png"
+    },
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "version": "1.0.0",
+      "language": "en",
+      "description": "Movies and TV series in 4K, HDR and 1080p from 4KHDHub with MP4 and HLS streams from HubCloud and HubDrive hosts.",
+      "adult": false,
+      "engine": "kotlin",
+      "file": "extensions/4khdhub-1.0.0.zs",
+      "size": 128150,
+      "sha256": "7f9219e873eafef0c7dd494f714eac73026d0e3c652a63c565f202b46feaad2e",
+      "icon": "icons/4khdhub.png"
     },
     {
       "id": "hdhub4u",
@@ -52,7 +65,7 @@
       "engine": "kotlin",
       "file": "extensions/hdhub4u-1.0.2.zs",
       "size": 123056,
-      "sha256": "bdd77a20c9561609977cd1dc32036f20702883e9a7d471047a8d16783662d3da",
+      "sha256": "a1b0ce07a775158299cbce42413ab4ad4cc14c5b3feb420fb6c251de1a0b9a3c",
       "icon": "icons/hdhub4u.png"
     },
     {
@@ -65,7 +78,7 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "28877eebc7ee157a6bfbdce9f7e29ee59c3eefe8051b248558bdb9d8b7e7183b",
+      "sha256": "1a3f6a5b77213cb2ba5461b67507674c3c8da1e3569466ab7a26b394a9eae9bd",
       "icon": "icons/kamababa.png"
     },
     {
@@ -78,7 +91,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.2.zs",
       "size": 143173,
-      "sha256": "49fe7cba1dfe09989b24f989a05114de4f5ef60b0805948ea572acbbbc1fc685",
+      "sha256": "4fc4ac46a498b6904777c3730a21f3808c2967a26fb34e263fbb63ab31e92759",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
