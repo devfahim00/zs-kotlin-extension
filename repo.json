@@ -13,7 +13,7 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "c907cc466ca76cd2d8e29cfcca5e024b622ad716b402e5035d80295537d27e6d",
+      "sha256": "ea9ae00bd8a1d55139fab6d1b48ff8a49a255c51deadd46d2ae1a4552240d71e",
       "icon": "icons/anikoto.png"
     },
     {
@@ -26,7 +26,7 @@
       "engine": "kotlin",
       "file": "extensions/bdixbdiptv-1.0.0.zs",
       "size": 102703,
-      "sha256": "fdf5a54776e44b0e7c0e4d8598e3cc4d04687077c3d7e78a2f0725e9efd4b7d2",
+      "sha256": "c9ad5fb1eda0c2edb477346afc470fdb3e0c603f7ad6da25cf93f03973f16ec2",
       "icon": "icons/bdixbdiptv.png"
     },
     {
@@ -39,7 +39,7 @@
       "engine": "kotlin",
       "file": "extensions/circleftp-1.0.0.zs",
       "size": 29309,
-      "sha256": "f92e3d6026efe57a5c8278e6544c83bec77c64edb497c4b46c6745b97c4a1f4e",
+      "sha256": "a1a13373194aa5530cd323af77095488f5943fc319e678637e1416a24a5831de",
       "icon": "icons/circleftp.png"
     },
     {
@@ -52,7 +52,7 @@
       "engine": "kotlin",
       "file": "extensions/4khdhub-1.0.0.zs",
       "size": 128150,
-      "sha256": "3d6778d309e55c26318010757e60a9b1898b871bfce4a66bc3ac15d93ea339ab",
+      "sha256": "99b5d1e61dfdee95d19c152d2fa2ce45c842d47ba110714d0d0c9c7bd0824cfe",
       "icon": "icons/4khdhub.png"
     },
     {
@@ -65,8 +65,21 @@
       "engine": "kotlin",
       "file": "extensions/hdhub4u-1.0.2.zs",
       "size": 123056,
-      "sha256": "c05fb6de2bab5ead801aacd461cdf85a49ceaaecc0e577ce24d572c8e94a6b72",
+      "sha256": "bf6cefb3ff75ef16e5c8337e818137cf1a997a5c6ba1b946d0d46b8e16379e6e",
       "icon": "icons/hdhub4u.png"
+    },
+    {
+      "id": "hqporner",
+      "name": "HQPorner",
+      "version": "1.0.0",
+      "language": "en",
+      "description": "Free HD tube videos - new releases, top of the week and month, all-time best, 4K / 1080p / 60fps and category grids, actress pages, with direct MP4 streams up to 4K.",
+      "adult": true,
+      "engine": "kotlin",
+      "file": "extensions/hqporner-1.0.0.zs",
+      "size": 111630,
+      "sha256": "54ccc4cc897bb7424fb92783b87cd21e42fbd4bbafa778f735eb61428868008c",
+      "icon": "icons/hqporner.png"
     },
     {
       "id": "kamababa",
@@ -78,7 +91,7 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "40ce01cc1029adc010a84dfbf71abb8c82fbacbfdaf7b4dcda5a3659881502a3",
+      "sha256": "bc054940f235333ffb57926d8e6e34967fedca9fb0054fff54813346e889e765",
       "icon": "icons/kamababa.png"
     },
     {
@@ -91,7 +104,7 @@
       "engine": "kotlin",
       "file": "extensions/txnhh-1.0.1.zs",
       "size": 105453,
-      "sha256": "f0392cb6693470bb62779520752216eade1835db7897afec1fcc154c2e4840fc",
+      "sha256": "fab6aaa7671756bf6461dc2ad2735b5744e2f38bc6855ebd7d511af222a34acf",
       "icon": "icons/txnhh.png"
     },
     {
@@ -104,7 +117,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.3.zs",
       "size": 143119,
-      "sha256": "5d5e1f01b3fd8964321f0976ddb63b56c18e8140f963d14db0dfbe44e8d325c0",
+      "sha256": "72159f6ef62dab4c91929d91a208bc87dddc0ce59e51586eac70db66e8c449dc",
       "icon": "icons/videoxxx-kt.png"
     },
     {
@@ -117,7 +130,7 @@
       "engine": "kotlin",
       "file": "extensions/xhamster-1.0.0.zs",
       "size": 101568,
-      "sha256": "726979958eaefdef0ee334bcf2cabab5c7fe2a68efbc34f207d2612e2c06785c",
+      "sha256": "bd3eddd47b5c2d92422fbcb0bd70a17fe86a09f909b7bb2e1afc5a465852b5f4",
       "icon": "icons/xhamster.png"
     }
   ]
