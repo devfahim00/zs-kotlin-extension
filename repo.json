@@ -13,7 +13,7 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "95a8b8b81824b9ce3cc7aaa0a6981dedf63a55c2a28efe9369740b63dd84a669",
+      "sha256": "8bfcea57d91074c0afd3c2e10d2d0fe99c66a3bb9b98529f6cf975469e59a25f",
       "icon": "icons/anikoto.png"
     },
     {
@@ -26,7 +26,7 @@
       "engine": "kotlin",
       "file": "extensions/bdixbdiptv-1.0.0.zs",
       "size": 102703,
-      "sha256": "3f682008c2f68d1c9c0180dcd8c350e569b28058b7bc2363bbd757e36407e233",
+      "sha256": "8ef8f780e3352d1fb091dbc22d5b8f1cd175049578f7618bac99cbcbe5274bdc",
       "icon": "icons/bdixbdiptv.png"
     },
     {
@@ -39,7 +39,7 @@
       "engine": "kotlin",
       "file": "extensions/circleftp-1.0.0.zs",
       "size": 29309,
-      "sha256": "e314b31d95b40b9983f79fddbcbd9539d12b12609eb375c4b1924331c4956c7a",
+      "sha256": "d260e7c936e45adb4f3fccad65bf07266fac19d1b90aedc3991d04f2a551af89",
       "icon": "icons/circleftp.png"
     },
     {
@@ -52,7 +52,7 @@
       "engine": "kotlin",
       "file": "extensions/4khdhub-1.0.0.zs",
       "size": 128150,
-      "sha256": "7f9219e873eafef0c7dd494f714eac73026d0e3c652a63c565f202b46feaad2e",
+      "sha256": "5741850a8f9dedd88970037ce763f69a5a7dc3c1698a031314b4f1dcea666438",
       "icon": "icons/4khdhub.png"
     },
     {
@@ -65,7 +65,7 @@
       "engine": "kotlin",
       "file": "extensions/hdhub4u-1.0.2.zs",
       "size": 123056,
-      "sha256": "a1b0ce07a775158299cbce42413ab4ad4cc14c5b3feb420fb6c251de1a0b9a3c",
+      "sha256": "5315e092f05abe064a22ccc89d6e35d480bc42c42d28b6c14dfd34ee645c1ed3",
       "icon": "icons/hdhub4u.png"
     },
     {
@@ -78,8 +78,21 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "1a3f6a5b77213cb2ba5461b67507674c3c8da1e3569466ab7a26b394a9eae9bd",
+      "sha256": "13821a17d1bd2287cb28e24586c3363e5129d4dc053b3efd8d4f1b5302871c66",
       "icon": "icons/kamababa.png"
+    },
+    {
+      "id": "txnhh",
+      "name": "TXNHH",
+      "version": "1.0.0",
+      "language": "en",
+      "description": "TXNHH (txnhh.com) - XNXX-style tube videos: today's selection, best, most viewed and tag grids, with adaptive HLS + MP4 streams and subtitles.",
+      "adult": true,
+      "engine": "kotlin",
+      "file": "extensions/txnhh-1.0.0.zs",
+      "size": 105488,
+      "sha256": "452fdaf64fd640dfcbc14c4b107524502dbe8ea568ab9c302397612a22f9db07",
+      "icon": "icons/txnhh.png"
     },
     {
       "id": "videoxxx-kt",
@@ -91,7 +104,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.2.zs",
       "size": 143173,
-      "sha256": "4fc4ac46a498b6904777c3730a21f3808c2967a26fb34e263fbb63ab31e92759",
+      "sha256": "9d32077df75827454769fe70e84f8c97274a010070ad35dedb92b7b388eb9701",
       "icon": "icons/videoxxx-kt.png"
     }
   ]
