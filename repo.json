@@ -13,7 +13,7 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "8bfcea57d91074c0afd3c2e10d2d0fe99c66a3bb9b98529f6cf975469e59a25f",
+      "sha256": "c907cc466ca76cd2d8e29cfcca5e024b622ad716b402e5035d80295537d27e6d",
       "icon": "icons/anikoto.png"
     },
     {
@@ -26,7 +26,7 @@
       "engine": "kotlin",
       "file": "extensions/bdixbdiptv-1.0.0.zs",
       "size": 102703,
-      "sha256": "8ef8f780e3352d1fb091dbc22d5b8f1cd175049578f7618bac99cbcbe5274bdc",
+      "sha256": "fdf5a54776e44b0e7c0e4d8598e3cc4d04687077c3d7e78a2f0725e9efd4b7d2",
       "icon": "icons/bdixbdiptv.png"
     },
     {
@@ -39,7 +39,7 @@
       "engine": "kotlin",
       "file": "extensions/circleftp-1.0.0.zs",
       "size": 29309,
-      "sha256": "d260e7c936e45adb4f3fccad65bf07266fac19d1b90aedc3991d04f2a551af89",
+      "sha256": "f92e3d6026efe57a5c8278e6544c83bec77c64edb497c4b46c6745b97c4a1f4e",
       "icon": "icons/circleftp.png"
     },
     {
@@ -52,7 +52,7 @@
       "engine": "kotlin",
       "file": "extensions/4khdhub-1.0.0.zs",
       "size": 128150,
-      "sha256": "5741850a8f9dedd88970037ce763f69a5a7dc3c1698a031314b4f1dcea666438",
+      "sha256": "3d6778d309e55c26318010757e60a9b1898b871bfce4a66bc3ac15d93ea339ab",
       "icon": "icons/4khdhub.png"
     },
     {
@@ -65,7 +65,7 @@
       "engine": "kotlin",
       "file": "extensions/hdhub4u-1.0.2.zs",
       "size": 123056,
-      "sha256": "5315e092f05abe064a22ccc89d6e35d480bc42c42d28b6c14dfd34ee645c1ed3",
+      "sha256": "c05fb6de2bab5ead801aacd461cdf85a49ceaaecc0e577ce24d572c8e94a6b72",
       "icon": "icons/hdhub4u.png"
     },
     {
@@ -78,34 +78,47 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "13821a17d1bd2287cb28e24586c3363e5129d4dc053b3efd8d4f1b5302871c66",
+      "sha256": "40ce01cc1029adc010a84dfbf71abb8c82fbacbfdaf7b4dcda5a3659881502a3",
       "icon": "icons/kamababa.png"
     },
     {
       "id": "txnhh",
       "name": "TXNHH",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "language": "en",
-      "description": "TXNHH (txnhh.com) - XNXX-style tube videos: today's selection, best, most viewed and tag grids, with adaptive HLS + MP4 streams and subtitles.",
+      "description": "XNXX-style tube videos: today's selection, best, most viewed and tag grids, with adaptive HLS + MP4 streams and subtitles.",
       "adult": true,
       "engine": "kotlin",
-      "file": "extensions/txnhh-1.0.0.zs",
-      "size": 105488,
-      "sha256": "452fdaf64fd640dfcbc14c4b107524502dbe8ea568ab9c302397612a22f9db07",
+      "file": "extensions/txnhh-1.0.1.zs",
+      "size": 105453,
+      "sha256": "f0392cb6693470bb62779520752216eade1835db7897afec1fcc154c2e4840fc",
       "icon": "icons/txnhh.png"
     },
     {
       "id": "videoxxx-kt",
       "name": "VideoXXX",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "language": "en",
-      "description": "VideoXXX provider (videoxxx.sex). Desi, Indian, amateur and international clips with MP4 streams up to 1080p.",
+      "description": "Desi, Indian, amateur and international clips with MP4 streams up to 1080p.",
       "adult": true,
       "engine": "kotlin",
-      "file": "extensions/videoxxx-kt-1.0.2.zs",
-      "size": 143173,
-      "sha256": "9d32077df75827454769fe70e84f8c97274a010070ad35dedb92b7b388eb9701",
+      "file": "extensions/videoxxx-kt-1.0.3.zs",
+      "size": 143119,
+      "sha256": "5d5e1f01b3fd8964321f0976ddb63b56c18e8140f963d14db0dfbe44e8d325c0",
       "icon": "icons/videoxxx-kt.png"
+    },
+    {
+      "id": "xhamster",
+      "name": "XHamster",
+      "version": "1.0.0",
+      "language": "en",
+      "description": "Free HD tube videos - trending, newest, best of the week and month grids, tag search, with adaptive HLS and direct MP4 streams.",
+      "adult": true,
+      "engine": "kotlin",
+      "file": "extensions/xhamster-1.0.0.zs",
+      "size": 101568,
+      "sha256": "726979958eaefdef0ee334bcf2cabab5c7fe2a68efbc34f207d2612e2c06785c",
+      "icon": "icons/xhamster.png"
     }
   ]
 }
