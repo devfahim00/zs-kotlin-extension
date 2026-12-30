@@ -13,7 +13,7 @@
       "engine": "kotlin",
       "file": "extensions/anikoto-1.0.0.zs",
       "size": 113649,
-      "sha256": "5bd8b1fc1c52ce53255f9121ab1aaeaf3a05132d0b75cc572ec8f0ae307bf5e2",
+      "sha256": "0ccf92d87f84270af7376d90b0847b62d578cf42dc5e518edbd3a204cd2d258f",
       "icon": "icons/anikoto.png"
     },
     {
@@ -26,7 +26,7 @@
       "engine": "kotlin",
       "file": "extensions/bdixbdiptv-1.0.0.zs",
       "size": 102703,
-      "sha256": "c833820d4470a0bde5a402f0b762b8a45ea31138353379ebfa12a6d1924e4a58",
+      "sha256": "e36c0f3f4578337c05b4f3fad0a6e5e65109c482a3f8d3a6aa8aa62b644a97e3",
       "icon": "icons/bdixbdiptv.png"
     },
     {
@@ -39,7 +39,7 @@
       "engine": "kotlin",
       "file": "extensions/circleftp-1.0.0.zs",
       "size": 29309,
-      "sha256": "68016b5f3bd07c394573d8679701c3194534b5a383f4dd653b4265825c18c048",
+      "sha256": "4c18712b4bbfb6767f862d4d3b5e07f5462fc78449b7ea252108aad174ec570c",
       "icon": "icons/circleftp.png"
     },
     {
@@ -52,7 +52,7 @@
       "engine": "kotlin",
       "file": "extensions/4khdhub-1.0.0.zs",
       "size": 128150,
-      "sha256": "ec49c326f76866dbd8656d1adc7579af445119acc8752bd5f3521a0d4b7c3e4e",
+      "sha256": "f3c58a6152f2273358d12c2d08acc53e0674c77f62ff0acf826179e7b0baffcd",
       "icon": "icons/4khdhub.png"
     },
     {
@@ -65,8 +65,21 @@
       "engine": "kotlin",
       "file": "extensions/hdhub4u-1.0.2.zs",
       "size": 123056,
-      "sha256": "7c1db15b5ff0a06a1071c2de8f9409fe5384d4d9c1305d0d3ae8a6a47c6adc31",
+      "sha256": "a9bffdd77f95e807d0cc3dad5dce7195b61eb9fa88aa9803174b88b7534d4b75",
       "icon": "icons/hdhub4u.png"
+    },
+    {
+      "id": "imdb",
+      "name": "PlayIMDb",
+      "version": "1.0.0",
+      "language": "en",
+      "description": "Watch any IMDb movie or TV show instantly - browse popular titles, search every IMDb title and stream it in up to 1080p.",
+      "adult": false,
+      "engine": "kotlin",
+      "file": "extensions/imdb-1.0.0.zs",
+      "size": 32833,
+      "sha256": "3ed49f4136bc06df24e42713551dc9336e4eae94a28b011e4b972e68b278157c",
+      "icon": "icons/imdb.png"
     },
     {
       "id": "kamababa",
@@ -78,7 +91,7 @@
       "engine": "kotlin",
       "file": "extensions/kamababa-1.2.2.zs",
       "size": 114223,
-      "sha256": "95aa5cd7f2ee6dc529a9e373142b84328a4dbb86fc8609b59199e1a503e96097",
+      "sha256": "e8128a234ad47dfd4d9b730caa21dc75c94e35bd0562e3d8b235c6fdb1e1a1f7",
       "icon": "icons/kamababa.png"
     },
     {
@@ -91,7 +104,7 @@
       "engine": "kotlin",
       "file": "extensions/txnhh-1.0.1.zs",
       "size": 105453,
-      "sha256": "1abb4e357ab70abdfb9d16a34b6f979e160aaad6ced10e71d895f194f4e834d5",
+      "sha256": "fd918689bdd1338f1ad72e868871df58a6755952c412a69bd3dadeff5fb9d76a",
       "icon": "icons/txnhh.png"
     },
     {
@@ -104,7 +117,7 @@
       "engine": "kotlin",
       "file": "extensions/videoxxx-kt-1.0.3.zs",
       "size": 143119,
-      "sha256": "f9df8421f0642e39bf3b904ea6daa2114b1aec7721052e3bb3f2af268a34547e",
+      "sha256": "05f61c724cf0e4de85603ee3ae01fffc8fad4f95ff4adc96495d7bd8e2765598",
       "icon": "icons/videoxxx-kt.png"
     },
     {
@@ -117,7 +130,7 @@
       "engine": "kotlin",
       "file": "extensions/xhamster-1.0.0.zs",
       "size": 101568,
-      "sha256": "aac4be7f4a9b0bdc14c872fd4b24d974b01c549a2dde3021f5ea5c54c90d2d73",
+      "sha256": "4d734c7ddde152239924692e5af8afcde8bab13c86b2aa30b01494acd35deba9",
       "icon": "icons/xhamster.png"
     }
   ]
